@@ -1,15 +1,3 @@
-
-## Helper Functions
-
-- [Common functions](#common-functions)
-- [Order functions](#order-functions)
-- [Product functions](#product-function)
-- [Withdrawal functions](#withdraw-functions)
-- [Compatibility functions](#compatibility-functions)
-- [Dokan WC functions](#dokan-woocommerce-functions)
-- [Admin functions](#admin-functions)
-- [Store function](#dokan-store-function)
-
 ### Common Functions
 
 | | |
