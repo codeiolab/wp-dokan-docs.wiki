@@ -1,3 +1,7 @@
+### Get seller/vendor id from product-id
+
+`  $seller_id     = get_post_field( 'post_author', $product_id );`
+
 ### Common Functions
 
 | | |
